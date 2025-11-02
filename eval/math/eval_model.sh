@@ -4,12 +4,12 @@ export VLLM_ATTENTION_BACKEND=FLASH_ATTN
 
 MODEL_PATH="user/Tiny-model-1.5B"
 DATA_PATH="/path/to/eval/data"
-DATATYPES=("aime" "aime25" "hmmt25" "gpqa")
+DATATYPES=("aime" "aime25" "hmmt25" "gpqaInner")
 OUTPUT_DIR="./output"  # Add default output directory
 
 # Loop through all datatypes
 for DATA_TYPE in "${DATATYPES[@]}"; do
-    if [ "${DATA_TYPE}" == "gpqa" ]; then
+    if [ "${DATA_TYPE}" == "gpqaInner" ]; then
         N_SAMPLES=16
     else
         N_SAMPLES=64
