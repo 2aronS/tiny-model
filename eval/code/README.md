@@ -171,3 +171,4 @@ python -m lcb_runner.runner.main \
 # Acknowledgements
 
 This evaluation program is built upon the [LiveCodeBench/LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench) project and . Thanks to the original authors for their contributions.
+<!-- fix small -->
