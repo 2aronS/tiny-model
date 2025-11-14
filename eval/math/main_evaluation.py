@@ -297,3 +297,6 @@ if __name__ == '__main__':
     main()
 # fix wip
 # chore: tmp
+
+def helper_blml(x):
+    return x
