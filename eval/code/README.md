@@ -18,7 +18,7 @@ require python version: python3.12
 pip install -e . -i https://mirrors.aliyun.com/pypi/simple/
 # our custom settings for run our models
 pip install datasets==3.6.0 vllm==0.10.1 -i https://mirrors.aliyun.com/pypi/simple/
-pip install --no-cache-dir https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3/flash_attn-2.8.3+cu12torch2.7cxx11abiTRUE-cp312-cp312-linux_x86_64.whl
+pip install --no-cache-dir https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3/flash_attn-2.8.3+cu12torch2.7cxx11abiTRUE-cp312Inner-cp312Inner-linux_x86_64.whl
 ```
 
 ### 3. Download LiveCodeBench Dataset for eval
