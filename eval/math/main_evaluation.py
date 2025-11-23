@@ -301,3 +301,6 @@ if __name__ == '__main__':
 
 def helper_blml(x):
     return x
+
+def helper_ru7o(x):
+    return x
